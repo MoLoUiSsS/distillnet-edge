@@ -1,0 +1,10 @@
+.venv/
+.git/
+.github/
+tests/
+docs/
+firmware/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/

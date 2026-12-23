@@ -1,0 +1,88 @@
+{
+  "dataset": {
+    "total_slots": 6400,
+    "train_slots": 4800,
+    "test_slots": 1600,
+    "train_episodes": 60,
+    "test_episodes": 20
+  },
+  "distillation": {
+    "temperature": 3.0,
+    "alpha": 0.7,
+    "teacher": {
+      "accuracy": 0.79,
+      "macro_f1": 0.760174182369238,
+      "params": 18051,
+      "fp32_bytes": 72204
+    },
+    "student_distilled_fp32": {
+      "accuracy": 0.804375,
+      "macro_f1": 0.7829518649565089,
+      "params": 307,
+      "fp32_bytes": 1228
+    },
+    "student_distilled_int8": {
+      "accuracy": 0.8025,
+      "macro_f1": 0.7828877464401561,
+      "params": 307,
+      "int8_total_bytes": 452
+    },
+    "student_scratch_fp32": {
+      "accuracy": 0.8025,
+      "macro_f1": 0.776005648275523,
+      "params": 307,
+      "fp32_bytes": 1228
+    },
+    "accuracy_gap_fp32_pct": -1.4374999999999916,
+    "accuracy_gap_int8_pct": -1.2499999999999956,
+    "kd_gain_over_scratch_pct": 0.187499999999996,
+    "compression_ratio_x": 159.7433628318584
+  },
+  "energy_evaluation": {
+    "coordinator_polling_baseline": {
+      "total_slots": 1600,
+      "delivered_packets": 1238,
+      "pdr": 0.77375,
+      "total_energy_mj": 815.5813592398865,
+      "energy_per_delivered_packet_mj": 0.6587894662680828,
+      "defer_rate": 0.0,
+      "energy_savings_vs_polling_pct": 0.0
+    },
+    "teacher_policy": {
+      "total_slots": 1600,
+      "delivered_packets": 1352,
+      "pdr": 0.845,
+      "total_energy_mj": 493.038019031893,
+      "energy_per_delivered_packet_mj": 0.36467309099992085,
+      "defer_rate": 0.143125,
+      "energy_savings_vs_polling_pct": 44.64497238158275
+    },
+    "student_distilled_fp32": {
+      "total_slots": 1600,
+      "delivered_packets": 1357,
+      "pdr": 0.848125,
+      "total_energy_mj": 489.4408665942638,
+      "energy_per_delivered_packet_mj": 0.3606786047120588,
+      "defer_rate": 0.159375,
+      "energy_savings_vs_polling_pct": 45.25130968543947
+    },
+    "student_distilled_int8": {
+      "total_slots": 1600,
+      "delivered_packets": 1353,
+      "pdr": 0.845625,
+      "total_energy_mj": 489.43845415468155,
+      "energy_per_delivered_packet_mj": 0.36174312945652737,
+      "defer_rate": 0.165,
+      "energy_savings_vs_polling_pct": 45.08972168214323
+    },
+    "student_scratch_fp32": {
+      "total_slots": 1600,
+      "delivered_packets": 1357,
+      "pdr": 0.848125,
+      "total_energy_mj": 489.06395918522344,
+      "energy_per_delivered_packet_mj": 0.360400854226399,
+      "defer_rate": 0.14625,
+      "energy_savings_vs_polling_pct": 45.29347042113448
+    }
+  }
+}
